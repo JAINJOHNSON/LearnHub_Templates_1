@@ -12,7 +12,7 @@
 
 <body>
 
-    <!--Nav Bar------------------------------------>
+    <!--Nav Bar-------------------------------------------------------------------------------->
     <nav class="navbar navbar-expand-lg bg-white border-bottom ">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#">Learn<span class="text-primary">Hub</span></a>
@@ -41,13 +41,54 @@
         </div>
     </nav>
 
-    <!--Banner------------------------------------->
+    <!-- Carousel--------------------------------------------------- -->
+
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="image/html_img_1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="image/Python_img_2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="image/React_img_3.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+
+
+
+
+
+
+    <!--Banner-------------------------------------------------------------------------------->
     <div class="bg-body-tertiary p-5 ">
         <h1 class="fw-bold m-0">All Courses</h1>
         <p class="text-muted">Pick a course and start learning today.</p>
     </div>
 
-    <!--Filter Section-->
+    <!--Filter Section------------------------------------------------------------------->
     <div class="d-flex justify-content-between container my-5">
         <div class="w-25">
             <input type="text" placeholder="Search Course" class="form-control">

@@ -5,6 +5,8 @@
     height: 300vh;
 }  */
 
+
+
 .submit-btn{
     transition: transform 0.5s ease-in-out;
 }
@@ -26,3 +28,11 @@
 
 /* Home Page ------------------------------------------------------- */
 
+
+.carousel-item img{
+    height: 300px;
+}
+
+.icon{
+    
+}
